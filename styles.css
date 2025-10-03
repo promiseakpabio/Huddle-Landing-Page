@@ -1,0 +1,107 @@
+    @font-face {
+        font-family: Poppins;
+        src: url("fonts/Poppins/Poppins-Regular.ttf");
+        font-family: Open_Sans;
+        src: url("fonts/Open_Sans/OpenSans-VariableFont_wdth\,wght.ttf");
+    }
+    body {
+        background-image: url("images/bg-desktop.svg");
+        background-color: hsl(257, 40%, 49%);
+        background-position: top left;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        color: white;
+        overflow: hidden;
+        font-family: Open_Sans;
+        font-weight: 400;
+    }
+
+    img {
+        height: 400px;
+        width: 600px;
+    }
+
+    .main {
+        width: 100%;
+        margin-top: 150px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .section {
+        width: 460px;
+        height: 200px;
+        position: relative;
+        bottom: 2px;
+        margin: 0px;
+    }
+
+    h1 {
+        margin: 0px;
+        width: 450px;
+        position: relative;
+        bottom: 10px;
+        font-family: Poppins, sans-serif;
+        font-weight: 600;
+    }
+
+    h1+h1 {
+        margin-top: 5px;
+        font-family: Poppins, sans-serif;
+        font-weight: 600;
+    }
+
+    button {
+        width: 155px;
+        height: 45px;
+        border: none;
+        border-radius: 50px;
+        background-color: white;
+        color: hsl(257, 40%, 49%);
+        box-shadow: 0 4px 20px 0 hsl(257, 40%, 30%, 1);
+    }
+
+    button:hover {
+        background-color: hsl(300, 69%, 71%);
+        color: white;
+        cursor: pointer;
+        box-shadow: 0 4px 20px 0 hsl(257, 40%, 30%, 1);   
+    }
+
+    #logo {
+        width: 180px;
+        height: 60px;
+        position: absolute;
+        top: 40px;
+        left: 123px;
+    }
+
+    .icons {
+        width: 130px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: absolute;
+        bottom: 40px;
+        right: 100px;
+    }
+
+    i {
+        border: 1px white solid;
+        border-radius: 100%;
+        width: 10px;
+        height: 20px;
+        padding: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;   
+    }
+
+    i:hover {
+        color: hsl(300, 69%, 55%);
+        border-color:  hsl(300, 69%, 55%);
+        cursor: pointer;
+    }
